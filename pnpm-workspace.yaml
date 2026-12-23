@@ -75,7 +75,7 @@ catalog:
   lightningcss: 1.33.0
   objc-js: 1.5.0
   pele: ^1.8.0
-  plist: 3.1.1
+  plist: 5.0.1
   react: 19.3.0
   react-dom: 19.3.0
   tailwindcss: 4.3.3
@@ -83,7 +83,7 @@ catalog:
   undici: 8.12.4
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
   vite-plus: 1.8.0
-  ws: 8.22.0
+  ws: 8.23.0
   yaml: ^2.9.0
   # Markdown pipeline: the server counts find matches with the same parser the
   # web renders with, so both must resolve to one version.
